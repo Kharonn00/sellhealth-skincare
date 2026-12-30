@@ -1,0 +1,219 @@
+[
+  {
+    "id": "kollagen",
+    "slug": "kollagen-intensiv",
+    "asin": null,
+    "name": "Kollagen Intensiv™",
+    "brand": "Skinception",
+    "category": "Anti-Aging & Wrinkles",
+    "score": 94,
+    "key_active": "Syn-Coll® (Palmitoyl Tripeptide-5)",
+    "guarantee_or_policy": "90-Day Guarantee",
+    "pro": "Patented Swiss Syn-Coll® peptide technology",
+    "con": "Premium investment ($59.95 / jar)",
+    "summary": "The manufacturer reports that Swiss Syn-Coll® accelerates collagen synthesis by 354% to smooth deep expression wrinkles.",
+    "price_display": "$59.95 / jar",
+    "source_type": "direct",
+    "affiliate_url": "https://www.kollagenintensiv.com/ct/282956",
+    "review_url": "/kollagen-intensiv-review.html",
+    "filter_tags": [
+      "anti-aging"
+    ],
+    "visual_badge_config": {
+      "icon": "fa-dna",
+      "color": "#cfa9ff",
+      "tone": "violet",
+      "label": "Anti-Aging"
+    }
+  },
+  {
+    "id": "synevra",
+    "slug": "synevra-ultralift",
+    "asin": null,
+    "name": "Synevra UltraLift™",
+    "brand": "Synevra Clinical",
+    "category": "Anti-Aging & Expression Lines",
+    "score": 91,
+    "key_active": "SYN-AKE® Dipeptide Complex",
+    "guarantee_or_policy": "60-Day Guarantee",
+    "pro": "Targets dynamic expression lines and forehead furrows",
+    "con": "Requires twice-daily consistent application",
+    "summary": "Targeted topical serum engineered with SYN-AKE dipeptide to smooth forehead furrows and dynamic expression creases.",
+    "price_display": "$79.00 / unit",
+    "source_type": "direct",
+    "affiliate_url": "https://fa90bat349vj5m8h47ps5z4k7l.hop.clickbank.net",
+    "review_url": "/synevra-ultralift-review.html",
+    "filter_tags": [
+      "anti-aging"
+    ],
+    "visual_badge_config": {
+      "icon": "fa-wand-magic-sparkles",
+      "color": "#cfa9ff",
+      "tone": "violet",
+      "label": "Anti-Aging"
+    }
+  },
+  {
+    "id": "illuminatural",
+    "slug": "illuminatural-6i",
+    "asin": null,
+    "name": "Illuminatural 6i™",
+    "brand": "Skinception",
+    "category": "Dark Spots & Brightening",
+    "score": 90,
+    "key_active": "Alpha-Arbutin & 5% Niacinamide",
+    "guarantee_or_policy": "90-Day Guarantee",
+    "pro": "Zero hydroquinone, mercury, steroids, or bleach",
+    "con": "Melanin renewal cycles take 30 to 90 days",
+    "summary": "Formulated with 4 botanical actives to intercept tyrosinase and fade sun spots, melasma, and hyperpigmentation without toxic bleach.",
+    "price_display": "$59.95 / bottle",
+    "source_type": "direct",
+    "affiliate_url": "https://www.illuminatural6i.com/ct/282956",
+    "review_url": "/illuminatural-6i-review.html",
+    "filter_tags": [
+      "brightening"
+    ],
+    "visual_badge_config": {
+      "icon": "fa-sun",
+      "color": "#ffb13b",
+      "tone": "amber",
+      "label": "Brightening"
+    }
+  },
+  {
+    "id": "eyelasticity",
+    "slug": "eyelasticity",
+    "asin": null,
+    "name": "Eyelasticity™",
+    "brand": "Skinception",
+    "category": "Eyes & Dark Circles",
+    "score": 89,
+    "key_active": "Eyeseryl® (Tetrapeptide-5) + Regu®-Age",
+    "guarantee_or_policy": "67-Day Guarantee",
+    "pro": "Targets vascular leakage and lymphatic micro-drainage",
+    "con": "Formulated specifically for the delicate periorbital zone",
+    "summary": "Multi-peptide eye therapy; the manufacturer reports significant reduction in periorbital puffiness and dark circle chromophore accumulation within 28 days.",
+    "price_display": "$59.95 / bottle",
+    "source_type": "direct",
+    "affiliate_url": "https://www.naturalhealthsource.com/products/eyelasticity-age-defying-eye-therapy/?aid=282956",
+    "review_url": "/eyelasticity-review.html",
+    "filter_tags": [
+      "eyes"
+    ],
+    "visual_badge_config": {
+      "icon": "fa-eye",
+      "color": "#4fdcff",
+      "tone": "cyan",
+      "label": "Periorbital"
+    }
+  },
+  {
+    "id": "dermefface",
+    "slug": "dermefface-fx7",
+    "asin": null,
+    "name": "Dermefface FX7®",
+    "brand": "Skinception",
+    "category": "Dermal Scar Remodeling",
+    "score": 92,
+    "key_active": "10.0% Symglucan® + Pro-Coll-One+",
+    "guarantee_or_policy": "90-Day Guarantee",
+    "pro": "10% Symglucan biological turnover accelerator",
+    "con": "Mature or keloid tissue requires 3 to 6 months patience",
+    "summary": "Formulated with 10% Symglucan and Pro-Coll-One+; the manufacturer reports up to a 1,190% boost in Type I collagen synthesis to help flatten scars.",
+    "price_display": "$59.95 / tube",
+    "source_type": "direct",
+    "affiliate_url": "https://www.dermeffacefx7.com/ct/282956",
+    "review_url": "/dermefface-fx7-review.html",
+    "filter_tags": [
+      "scar-care"
+    ],
+    "visual_badge_config": {
+      "icon": "fa-bandage",
+      "color": "#37f5b0",
+      "tone": "emerald",
+      "label": "Scar Care"
+    }
+  },
+  {
+    "id": "hydrossential",
+    "slug": "hydrossential",
+    "asin": null,
+    "name": "Hydrossential™",
+    "brand": "Hydrossential",
+    "category": "Botanical Hydration",
+    "score": 76,
+    "key_active": "Jojoba, Gotu Kola & Aloe",
+    "guarantee_or_policy": "60-Day Guarantee",
+    "pro": "Fast-absorbing 1 fl oz dropper serum with aloe, jojoba, gotu kola, and green tea",
+    "con": "Uses a proprietary blend — exact active percentages are not published online",
+    "summary": "Lightweight 30 ml botanical serum pairing jojoba wax esters, gotu kola, green tea, and aloe vera; exact percentages are undisclosed in a proprietary blend.",
+    "price_display": "$69.00 / bottle",
+    "source_type": "direct",
+    "affiliate_url": "https://21ac6covthykdn0bzbwe5hhh1d.hop.clickbank.net",
+    "review_url": "/hydrossential-review.html",
+    "filter_tags": [
+      "hydration"
+    ],
+    "visual_badge_config": {
+      "icon": "fa-droplet",
+      "color": "#4fdcff",
+      "tone": "cyan",
+      "label": "Hydration"
+    }
+  },
+  {
+    "id": "paulas-choice-bha",
+    "slug": "paulas-choice-2-bha",
+    "asin": "B00949CTQQ",
+    "name": "Paula's Choice 2% BHA",
+    "brand": "Paula's Choice",
+    "category": "BHA Pore Exfoliant",
+    "score": 88,
+    "key_active": "2% Salicylic Acid (pH 3.2–3.8)",
+    "guarantee_or_policy": "Retail Return Policy",
+    "pro": "Transparent 8-ingredient fragrance-free INCI at optimal free-acid pH",
+    "con": "Glycol base leaves light slip; conflicts with same-night retinol/AHA",
+    "summary": "Fragrance-free 4 fl oz leave-on 2% salicylic acid exfoliant at pH 3.2–3.8; high transparency with clear layering limits.",
+    "price_display": "Amazon (paid link)",
+    "source_type": "amazon",
+    "affiliate_url": "https://www.amazon.com/dp/B00949CTQQ?tag=dermaudit-20",
+    "review_url": "/paulas-choice-2-bha-review.html",
+    "filter_tags": [
+      "bha-aha"
+    ],
+    "visual_badge_config": {
+      "icon": "fa-flask",
+      "color": "#4fdcff",
+      "tone": "cyan",
+      "label": "BHA/AHA"
+    }
+  },
+  {
+    "id": "cerave-retinol",
+    "slug": "cerave-retinol-serum",
+    "asin": "B07XJ7XWLW",
+    "name": "CeraVe Retinol Serum",
+    "brand": "CeraVe",
+    "category": "Encapsulated Retinol",
+    "score": 84,
+    "key_active": "Encapsulated Retinol + 3 Ceramides",
+    "guarantee_or_policy": "Retail Return Policy",
+    "pro": "Pairs MVE retinol with ceramides NP/AP/EOP, niacinamide, and hyaluronic acid",
+    "con": "Exact retinol percentage is undisclosed in the 37-ingredient INCI list",
+    "summary": "Barrier-buffered 1 fl oz encapsulated retinol serum built for gentle beginner tolerance; exact retinol dose is undisclosed.",
+    "price_display": "Amazon (paid link)",
+    "source_type": "amazon",
+    "affiliate_url": "https://www.amazon.com/dp/B07XJ7XWLW?tag=dermaudit-20",
+    "review_url": "/cerave-retinol-serum-review.html",
+    "filter_tags": [
+      "anti-aging",
+      "retinoids"
+    ],
+    "visual_badge_config": {
+      "icon": "fa-vial",
+      "color": "#cfa9ff",
+      "tone": "violet",
+      "label": "Retinoids"
+    }
+  }
+]
